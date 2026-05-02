@@ -1,0 +1,21 @@
+{
+  "name": "scalable-chat-redis-streams",
+  "version": "1.0.0",
+  "description": "Scalable WebSocket chat with uWebSockets.js and Redis Streams",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts"
+  },
+  "dependencies": {
+    "ioredis": "^5.3.2",
+    "uWebSockets.js": "github:uNetworking/uWebSockets.js#v20.61.0",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
